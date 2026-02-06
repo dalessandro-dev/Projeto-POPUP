@@ -1,0 +1,16 @@
+.p {
+  margin: 0;
+  color: var(--secondary-income);
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 125%;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-top: 16px;
+}

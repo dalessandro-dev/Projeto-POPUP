@@ -1,0 +1,31 @@
+.purchase-details-div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.purchase-details-div p {
+  margin: 0;
+}
+
+.date-div {
+  color: var(--neutral-text);
+}
+
+.container {
+  display: flex;
+  font-size: 15px;
+}
+
+.description {
+  font-weight: bold;
+}
+
+.expense {
+  color: var(--secondary-expense)
+}
+
+.income {
+  color: var(--secondary-income)
+}

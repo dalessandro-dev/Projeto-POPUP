@@ -1,0 +1,26 @@
+.whole-bar {
+  background-color: var(--neutral-background);
+  height: 40px;
+  width: 100%;
+  margin: 40px 32px 16px 32px;
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.filled-bar {
+  height: 100%;
+  background-color: var(--primary-highlight);
+  color: var(--neutral-background);
+  font-size: 16px;
+  line-height: 120%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: width 0.3s ease;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+}

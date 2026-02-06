@@ -1,0 +1,23 @@
+.card {
+  width: 435px;
+  background-color: var(--neutral-surface);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: var(--neutral-header);
+  height: 56px;
+  border-radius: 16px 16px 0 0;
+  text-align: center;
+  padding: 16px;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+}

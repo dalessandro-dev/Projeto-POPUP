@@ -1,0 +1,9 @@
+.main {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--neutral-background);
+  padding: 80px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
